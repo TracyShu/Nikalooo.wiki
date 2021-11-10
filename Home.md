@@ -1,4 +1,6 @@
-Welcome to the Nikalooo wiki!
+******Welcome to the Nikalooo wiki!******
+·****Introduction****
+
 [Introduction](https://github.com/TracyShu/Nikalooo)
  This is our agile project,our group is 32
   
@@ -7,22 +9,23 @@ Welcome to the Nikalooo wiki!
   ·Flossie
   ·Ron
 
-·Stakeholder register
+·****Stakeholder register****
 
 [Stakeholder register](https://github.com/TracyShu/Nikalooo)
 
-·Persona
+·****Persona****
 
 [Persona](https://github.com/TracyShu/Nikalooo)
 
-·Resource list
+·****Resource list****
 
 [Resource list](https://github.com/Yamyamua/54545.wiki.git)
 
-·Gantt chart
+·****Gantt chart****
 
 [Gantt chart](https://github.com/TracyShu/Nikalooo)
 
-·UAT
+·****UAT****
 
 [UAT](https://github.com/TracyShu/Nikalooo)
+
