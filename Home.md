@@ -5,8 +5,11 @@
  This is our agile project,our group is 32
   
   ·Tracy
-  ·Yam Yam
+  
+  ·Yamyam
+  
   ·Flossie
+  
   ·Ron
 
 ·****Stakeholder register****
