@@ -1,1 +1,0 @@
-[PERSONA TEMPLATE](https://github.com/TracyShu/Nikalooo)
