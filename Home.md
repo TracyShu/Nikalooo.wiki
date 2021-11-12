@@ -2,7 +2,7 @@
 
 ·****Introduction****
 
-[Introduction](https://github.com/TracyShu/Nikalooo)
+[Introduction](https://github.com/TracyShu/Nikalooo.git)
  
   This is our agile project,our group is 32
   
@@ -16,23 +16,23 @@
 
 ·****Stakeholder register****
 
-[Stakeholder register](https://github.com/TracyShu/Nikalooo)
+[Stakeholder register](https://github.com/TracyShu/Nikalooo.git)
 
 ·****Persona****
 
-[Persona](https://github.com/TracyShu/Nikalooo)
+[Persona](https://github.com/TracyShu/Nikalooo.git)
 
 ·****Resource list****
 
-[Resource list](https://github.com/Yamyamua/54545.wiki.git)
+[Resource list](https://github.com/TracyShu/Nikalooo.git)
 
 ·****Meeting reports****
 
-[meeting reports](https://github.com/TracyShu/Nikalooo)
+[Meeting reports](https://github.com/TracyShu/Nikalooo.git)
 
 ·****Gantt chart****
 
-[Gantt chart](https://github.com/TracyShu/Nikalooo)
+[Gantt chart](https://github.com/TracyShu/Nikalooo.git)
 
 ·****UAT****
 
