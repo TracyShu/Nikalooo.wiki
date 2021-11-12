@@ -36,7 +36,7 @@
 
 ·****UAT****
 
-[UAT](https://github.com/TracyShu/Nikalooo)
+[UAT](https://github.com/TracyShu/Nikalooo.git)
 
 ·****Risk Register****
 
