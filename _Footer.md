@@ -1,3 +1,0 @@
-|**ID** |**Date raised**|**Risk description**|**Likelihood of the risk occurring**|**Impact if the risk occurs**|**Severity**  |**Owner**|**Mitigating action**|**Status** |**Useful resources**|
-|------|-----|-----|------|-----|-----|------|-----|-----|------|
-|32| [29-10-2021]         |  Project purpose and need is not well-defined.（ Political Econonmic  Soci-cultural  Technological Legal Environmental）         |Medium|   High        | High         |Project Sponsor|Complete a business case if not already provided and ensure purpose is well defined on Project Charter and PID.            | Open        |https://www.stakeholdermap.com/project-templates/business-case-template.html |
