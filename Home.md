@@ -1,4 +1,4 @@
-******Welcome to the Nikalooo wiki!******
+[page](https://ying2661377275.github.io/web/)******Welcome to the Nikalooo wiki!******
 
 ·****Introduction****
 
